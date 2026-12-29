@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# environment variables
+.env
+
+# data
+data/raw/*.csv
+
+# logs
+*.log
+
+# os files
+.DS_Store
+.thumbs.db
